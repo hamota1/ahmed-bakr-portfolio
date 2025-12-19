@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="business-page">
+    <div id="canvas-container"></div>
+
+    <div class="main-wrapper">
+        <nav class="glass-nav">
+            <div class="nav-brand">Dr. BAKR</div>
+            <div class="nav-links">
+                <a href="index.html">Veterinary</a>
+                <a href="creative.html">Creative</a>
+                <a href="business.html" class="active">Business</a>
+            </div>
+        </nav>
+
+        <!-- 1. Profile Box (Global) -->
+        <section class="hero-section glass-panel">
+            <div class="profile-img-container">
+                <img src="assets/images/profile.jpg" class="profile-pic"
+                    onerror="this.src='https://placehold.co/200x200?text=AB'">
+            </div>
+            <h2 style="font-size: 1.8rem; margin: 15px 0 5px;">Ahmed Mohamed Bakr</h2>
+            <h3 style="font-size: 1.2rem; color: #ea580c; margin-bottom: 10px;">Veterinarian</h3>
+            <p style="font-size: 0.9rem; color: #94a3b8; line-height: 1.6;">
+                Clinical Diagnosis | Poultry Science | Video Editing <br>
+                Graphic Design | AI Tools | Scientific Research
+            </p>
+        </section>
+
+        <!-- 2. Page Title Bar -->
+        <section class="glass-panel" style="margin-top: 30px; margin-bottom: 50px; text-align: center; padding: 30px;">
+            <h1 class="hero-name">Business Hub</h1>
+            <p class="hero-titles">Strategy, Reports & Documents</p>
+        </section>
+
+        <main class="shelf-container">
+            <div class="shelf-col">
+                <h3>Presentations</h3>
+                <div id="ppt-list" class="content-grid" style="grid-template-columns: 1fr;"></div>
+            </div>
+            <div class="shelf-col">
+                <h3>Documents</h3>
+                <div id="doc-list" class="content-grid" style="grid-template-columns: 1fr;"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Contact Footer -->
+    <footer class="page-footer">
+        <div class="contact-box">
+            <h3 class="contact-title">Let's Connect</h3>
+            <div class="social-links">
+                <a href="#" id="contact-btn" class="social-btn" title="Contact Me"><i class="fas fa-envelope"></i></a>
+                <a href="https://linkedin.com/in/ahmed-bakr-vet" target="_blank" class="social-btn" title="LinkedIn"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-btn" title="Behance"><i class="fab fa-behance"></i></a>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2025 Dr. Ahmed Bakr. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Contact Form Modal -->
+    <div id="contact-modal" class="contact-modal">
+        <div class="contact-form-card">
+            <span class="close-contact">&times;</span>
+            <h2 class="contact-title" style="text-align: center;">Send a Message</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" class="form-input" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label>Your Email</label>
+                    <input type="email" class="form-input" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea class="form-textarea" placeholder="How can I help you?" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/three-bg.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
